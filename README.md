@@ -1,18 +1,17 @@
-# Quiz Game — IQ Practice
+# Quiz Game
 
-> Train your reasoning with hundreds of IQ-style questions — logic, patterns, verbal reasoning, number series, and memory challenges.
-
-## Description
-`Quiz Game` is a lightweight Python quiz app that helps you practice IQ-style questions. It includes practice and timed modes, step-by-step explanations, and progress tracking. Ideal for students, job-test preparation, and anyone who wants daily brain training.
+A lightweight command-line True/False quiz game written in Python. Each round picks 10 random questions from the question bank, checks your answers and keeps your score.
 
 ## Features
-- Hundreds of IQ-style questions across categories (Logic, Verbal, Numeric, Memory)
-- Practice mode (untimed) and Timed mode (simulate test conditions)
-- Explanations for answers so you learn as you play
-- Progress tracking with local history
-- Simple command-line interface — no account required
+
+- Random selection of 10 questions per round from a bank of ~50 True/False questions
+- Flexible answer input: `true`/`false`, `t`/`f`, `yes`/`no`, `1`/`0`
+- Live score after every question and a final score at the end
+- No dependencies — pure Python standard library
+- Simple command-line interface, no account required
 
 ## Quick Start
+
 1. Make sure you have Python 3.8+ installed.
 2. From the project root, run:
 
@@ -20,9 +19,16 @@
 python main.py
 ```
 
-The app will present category choices and start the quiz in the chosen mode.
-
 ## Files
-- `main.py` — application entry point
-- `data.py` — question bank and data loader
-- `question_model.py` — question model and utilities
+
+- `main.py` — quiz flow, answer checking and score tracking
+- `data.py` — the question bank
+- `question_model.py` — the `Question` model and random question selector
+
+## Adding Questions
+
+Add a new entry to `quiz_data` in `data.py`:
+
+```python
+{"question": "Your question here.", "answer": "True"},
+```
