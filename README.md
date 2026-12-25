@@ -19,6 +19,32 @@ A lightweight command-line True/False quiz game written in Python. Each round pi
 python main.py
 ```
 
+### Accepted answers
+`true`/`false`, `t`/`f`, `yes`/`no`, `y`/`n`, or `1`/`0` (case-insensitive).
+
+### How to run tests
+No test suite yet — run the game directly with `python main.py`.
+
+### Sample gameplay
+```text
+Q040: Humans can breathe and swallow at the same time. (True/False)
+Your answer: true
+❌ That's wrong.
+The correct answer was: False.
+Your current score is: 0/1.
+
+Q045: Your heart is located on the right side of your chest. (True/False)
+Your answer: false
+✅ You got it right!
+The correct answer was: False.
+Your current score is: 1/2.
+
+...
+
+🎉 You've completed the quiz!
+Your final score is: 6/10.
+```
+
 ## Files
 
 - `main.py` — quiz flow, answer checking and score tracking
