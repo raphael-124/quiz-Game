@@ -32,3 +32,11 @@ Add a new entry to `quiz_data` in `data.py`:
 ```python
 {"question": "Your question here.", "answer": "True"},
 ```
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to get started. Feel free to open an issue for bugs, ideas, or questions.
+
+## Support
+
+If you find this project useful, consider giving it a ⭐ on GitHub — it helps others discover it.
